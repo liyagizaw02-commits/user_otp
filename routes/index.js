@@ -11,5 +11,8 @@ router.use('/permissions', require('./permissionRoutes'));
 router.use('/admins', require('./adminRoutes'));
 // v1 passenger OTP routes removed; use /auth/request-otp and /auth/verify-otp
 
+// Analytics proxy routes
+router.use('/v1/analytics', require('./analyticsRoutes'));
+
 
 module.exports = router;
