@@ -13,6 +13,7 @@ router.use('/admins', require('./adminRoutes'));
 
 // Analytics proxy routes
 router.use('/v1/analytics', require('./analyticsRoutes'));
+router.use('/v1/rewards', require('./rewardRoutes'));
 
 
 module.exports = router;
